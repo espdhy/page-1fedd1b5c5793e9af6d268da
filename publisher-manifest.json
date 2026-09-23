@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "58804ab56adb32faef437aab",
+  "owner": "espdhy",
+  "repo": "page-1fedd1b5c5793e9af6d268da",
+  "title": "Kirino",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1fedd1b5c5793e9af6d268da",
+      "a": "Kirino",
+      "b": "2027官方最新地址导航",
+      "entity": "Kirino",
+      "brand": "Kirino",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6e916fb879370fe8629916d2e9e94c705d359c9b4c6e057d5c77936578e60dac",
+      "content": {
+        "primary_entity": "Kirino",
+        "keyword1": "Kirino",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android 与路由器固件均有对应订阅导入方式，按设备系统选择客户端即可。",
+          "AI_CLOSING_TITLE": "选好设备，开始连接",
+          "AI_CLOSING_TEXT": "确认设备数量与所需流量后，选择适合的套餐并完成订阅配置，即可在常用设备上使用 Kirino。",
+          "AI_DESCRIPTION": "，Kirino 面向需要海外加速的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，并带 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，适合小型团队统一配置。套餐可按月或按年付费，年付在价格上更划算。",
+          "AI_FEATURES_TITLE": "套餐与设备搭配",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度快速判断适合的套餐。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量选择即可。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "3 台、5 台与 20 台三档在线设备上限，覆盖个人到小型团队场景。",
+          "AI_FEATURE_TITLE_3": "按线路需求选档",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_GUIDE_INTRO": "先明确用量与设备，再按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TEXT_1": "对比基础版、旗舰版与团队版的月流量、设备数和线路特性，选定一档。",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TEXT_2": "确认常用设备的操作系统与客户端版本，查看对应的适配要求。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "依客户端文档添加订阅信息，完成后在设备上选择节点连接。",
+          "AI_HERO_SUBTITLE": "Kirino 海外加速，按需选套餐",
+          "AI_HERO_INTRO": "Kirino 提供基础版、旗舰版与团队版三档海外加速订阅，覆盖不同流量规模与设备数量需求。基础版适合轻度使用，旗舰版面向流媒体与游戏加速，团队版适合多设备协作。按月或按年订阅均可灵活选择。",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付方案价格更划算",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。按流量与设备数选择即可。",
+          "AI_VISUAL_TITLE": "Kirino 加速套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。选择时先看常用设备数量和月流量消耗，再决定是否需要专线节点。",
+          "AI_FAQ_ANSWER_2": "Kirino 支持按月付费，也提供按年付费方案。基础版按年 ¥150，旗舰版按年 ¥350，团队版按年 ¥850，均比按月支付更划算。长期使用可以优先考虑年付。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中导入订阅链接即可。不同系统有各自的配置文档，导入后选择节点并连接，建议先确认设备数量和套餐限额是否匹配。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线，针对游戏加速做了优化，并配有 7x24 优先工单支持。团队版提供 VIP 专属高带宽节点，适合多人共享或对带宽要求更高的场景。",
+          "AI_FAQ_ANSWER_5": "团队版最多支持 20 台设备同时在线，并提供企业定制路由选项和专属客户经理。多设备或多人使用时，团队版比基础版更容易管理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版的主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "Kirino 可以按月付费还是只能按年付费？",
+          "AI_FAQ_QUESTION_3": "如何在设备上导入 Kirino 订阅？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_5": "团队版适合什么样的使用场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "acwdk.cn",
+    "host": "acwdk.cn"
+  },
+  "file_hashes": {
+    "index.html": "d02272746f4038ec0b3d9ad81c5c44cbd7fe0ccd11674a9fab829f76ace40aad",
+    "sitemap.xml": "3c2ad0f5ec5471c0d4fbe62ce4af4789b296632d3393f482acd1d4e733e093e1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6751b7aba8eed84bd560feacefbe84c974a1d497bcd30d43a73363fdf6a63313",
+    "robots.txt": "14b60bd21a9e58f0aa4ab8e1cd9d38ea770076d23b3ef6e659d1019dba8d1e7a",
+    "163908d27919abf1ced796f26a15aa04.txt": "64a2cc759c71cf13a0567972e0888c87f06c4b7061f22d9904bb9a1b9d6d004e"
+  },
+  "revision": "b5010dc09b07eb980ddb42c61c115c22ee42b8acdaf076c0ae42534a8574c304"
+}
